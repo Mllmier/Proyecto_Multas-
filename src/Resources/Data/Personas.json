@@ -1,0 +1,38 @@
+[
+  {
+    "idPersona": "1",
+    "documentoIdentidad": "1002456789",
+    "nombre": "María",
+    "apellido": "López",
+    "fechaNacimiento": "2000-05-15",
+    "direccion": "Calle 123 #45-67",
+    "telefono": "3001234567",
+    "edad": "25",
+    "email": "maria@gmail.com",
+    "tipoSangre": "O+"
+  },
+  {
+    "idPersona": "2",
+    "documentoIdentidad": "987654321",
+    "nombre": "Juan",
+    "apellido": "Pérez",
+    "fechaNacimiento": "1995-08-20",
+    "direccion": "Carrera 45 #67-89",
+    "telefono": "3119876543",
+    "edad": "30",
+    "email": "juan@hotmail.com",
+    "tipoSangre": "A+"
+  },
+  {
+    "idPersona": "3",
+    "documentoIdentidad": "1234567890",
+    "nombre": "Roque",
+    "apellido": "felix",
+    "fechaNacimiento": "1995-09-20",
+    "direccion": "Carrera 45 #65-06",
+    "telefono": "3113456789",
+    "edad": "66",
+    "email": "roque@hotmail.com",
+    "tipoSangre": "B+"
+  }
+]
