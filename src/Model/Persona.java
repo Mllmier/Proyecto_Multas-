@@ -19,7 +19,8 @@ public class Persona   {
    private String edad;
    private String email;
    private String tipoSangre;
-      private Date fechaExpedicionDoc;
+   private Date fechaExpedicionDoc;
+   private String contraseña;
 
     public Persona(String idPersona, String nombre, String apellido,String tipoDocumento, Date fechaExpedicionDoc,String documentoIdentidad, Date fechaNacimiento, String direccion, String telefono, String edad, String email, String tipoSangre){ 
        

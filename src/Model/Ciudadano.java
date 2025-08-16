@@ -2,14 +2,12 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package DAO_Impl;
-
-import DAO.UsuarioDAO;
+package Model;
 
 /**
  *
  * @author Maria liz
  */
-//public class UsuarioDaoImpl  extends UsuarioDAO{
+public class Ciudadano {
     
-//}
+}
